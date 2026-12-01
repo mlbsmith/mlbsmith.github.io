@@ -18,7 +18,7 @@ Essays - Michel de Montaigne
 
 The Servile State - Hilaire Belloc
 
-The Eye of the Bedlam Bride - Matt Dinniman
+This Inevitable Ruin - Matt Dinniman
 
 ## Bookshelf
 
