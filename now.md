@@ -8,8 +8,7 @@ What I'm up to right now.
 
 ## Learning
 
-I'm currently trying to catch up on Casey Muratori's [performance aware programming](https://www.computerenhance.com/p/table-of-contents) course.
-It's slow-going, but I'm really enjoying learning how to write code that works _with_ the CPU instead of against it.
+I am reading up on networking protocols and the technology foundational to WireGuard and Tailscale.
 
 ## Projects
 
