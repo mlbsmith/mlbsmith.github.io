@@ -18,8 +18,6 @@ Essays - Michel de Montaigne
 
 The Servile State - Hilaire Belloc
 
-This Inevitable Ruin - Matt Dinniman
-
 ## Bookshelf
 
 {% assign reading_years = site.data.reading_books | map: "year" | uniq | sort | reverse %}
