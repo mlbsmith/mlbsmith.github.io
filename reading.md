@@ -10,13 +10,9 @@ The only review I've ever done publicly is <a href="{{ site.baseurl }}/thirty/">
 
 ## Currently reading
 
-Thinking in Systems - Donella Meadows
-
-The Autobiography of Benjamin Franklin - Benjamin Franklin
-
-Essays - Michel de Montaigne
-
 The Servile State - Hilaire Belloc
+
+The Limits of Correctness - Brian Cantwell Smith
 
 ## Bookshelf
 
