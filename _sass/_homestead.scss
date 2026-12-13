@@ -1,0 +1,160 @@
+.landing-section {
+  margin-top: -10px;
+  text-align: center;
+  overflow: hidden;
+
+  p {
+    margin: 0 0 .35em;
+  }
+
+  h1 {
+    font-size: clamp(27px, 5vw, 36px);
+    font-weight: normal;
+    line-height: 1.15;
+    margin: 0 auto .55em;
+    text-wrap: balance;
+
+    em { display: inline-block; }
+  }
+}
+
+// Both drawings share the same horizontal scale where the path meets the gate.
+// Let the outer trees fall outside the frame on small screens.
+.homestead svg,
+.cottage-path {
+  display: block;
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 140%;
+  max-width: 660px;
+}
+
+.homestead {
+  mask-image: linear-gradient(to right, transparent, black 16%, black 84%, transparent);
+
+  svg {
+    height: auto;
+  }
+
+  .day-only { display: none; }
+
+  .gate-leaf {
+    transform-origin: 239px 170px;
+    transform: skewY(-29deg) scaleX(.39);
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .gate-leaf {
+      animation: open-gate 1.5s cubic-bezier(.55, 0, .2, 1);
+    }
+
+    .chimney-smoke path {
+      stroke-dasharray: 100;
+      transform-origin: 320px 48px;
+      animation: smoke-rise 5.4s linear infinite;
+
+      &:nth-child(2) { animation-delay: -1.8s; }
+      &:nth-child(3) { animation-delay: -3.6s; }
+    }
+  }
+}
+
+@keyframes open-gate {
+  from { transform: none; }
+}
+
+// Draw each wisp from the chimney, then let its tail lift away.
+@keyframes smoke-rise {
+  0%   { stroke-dashoffset: 100; opacity: 0; transform: skewX(8deg); }
+  18%  { opacity: 1; }
+  45%  { stroke-dashoffset: 18; opacity: .85; }
+  100% { stroke-dashoffset: -100; opacity: 0; transform: skewX(-14deg); }
+}
+
+html[data-theme="light"] .homestead {
+  .day-only { display: inline; }
+  .night-sky { display: none; }
+}
+
+.landing-paths {
+  display: grid;
+  position: relative;
+  grid-template-columns: 100%;
+  grid-auto-rows: 3.4em;
+  font-size: 22px;
+
+  .cottage-path {
+    position: absolute;
+    top: -1px;
+    height: calc(100% + 2px);
+    pointer-events: none;
+    mask-image: linear-gradient(black 80%, transparent),
+                linear-gradient(to right, transparent 14%, black 18%, black 82%, transparent 86%);
+    mask-composite: intersect;
+  }
+
+  a {
+    display: flex;
+    align-items: center;
+    justify-self: start;
+    margin-left: 50%;
+    gap: .65em;
+    line-height: 1.15;
+    padding: 0 0 .25em 1.15em;
+    text-align: left;
+    text-wrap: balance;
+    text-decoration: underline;
+    text-underline-offset: .14em;
+
+    &:nth-of-type(odd) {
+      margin: 0 50% 0 0;
+      padding: 0 1.15em .25em 0;
+      justify-self: end;
+      flex-direction: row-reverse;
+      text-align: right;
+    }
+
+    &:first-of-type { text-decoration: none; }
+
+    &:hover, &:active {
+      background: none;
+      text-decoration-thickness: 2px;
+      u { text-decoration-thickness: 2px; }
+    }
+
+    &:focus-visible {
+      outline: 1px dashed currentColor;
+      outline-offset: -1px;
+    }
+
+    svg {
+      flex: none;
+      width: 2.4em;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+  }
+
+  @include mobile {
+    font-size: 20px;
+    a {
+      gap: .4em;
+      &:nth-of-type(odd) { padding-right: .5em; }
+      &:nth-of-type(even) { padding-left: .5em; }
+      svg { width: 2.1em; }
+    }
+  }
+
+  @media screen and (max-width: 420px) {
+    a:first-of-type {
+      margin-right: calc(50% - 4px);
+      padding-right: 0;
+      font-size: clamp(16px, 5vw, 20px);
+      gap: .3em;
+    }
+  }
+}

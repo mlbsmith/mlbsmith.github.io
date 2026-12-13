@@ -1,0 +1,157 @@
+<div class="homestead">
+  <svg viewBox="0 0 660 210" width="660" height="210" aria-hidden="true"
+       stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <defs>
+      <pattern id="hatching" width="4" height="4" patternUnits="userSpaceOnUse">
+        <path d="M-1 1 1-1M0 4 4 0M3 5 5 3" stroke-width=".8"/>
+      </pattern>
+      <path id="star" d="M0-4Q0 0 3 0Q0 0 0 4Q0 0-3 0Q0 0 0-4" fill="currentColor" stroke-width=".7"/>
+      <g id="fir" stroke-width="1.1">
+        <path d="M0 0 0-83m-2 82 2-55L2-1" fill="currentColor"/>
+        <path fill="currentColor" stroke="none" d="M0-94Q-2-80-7-74L-2-76Q-5-69-10-65L-4-67-8-61-2-64Q-9-54-13-54L-6-55-11-50-2-55Q-7-46-16-43L-7-44-12-39-2-44Q-8-36-19-32L-10-33-15-29-3-34Q-10-25-20-23L-13-23-17-19-3-23-9-17 0-21 11-16 7-21 20-18 13-24 21-23Q10-26 3-33L14-29 10-34 17-32 4-43 15-40 10-45 17-44Q8-48 4-54L12-51 9-55 14-54Q6-59 3-65L10-62 6-68 9-67Q4-72 2-78L6-76Z"/>
+        <path d="M-9-70l9-6 7 5m-19 13 12-6 12 7m-15 6-13 5 5-4m14 1 12 3m-33 9 16-5m3 4 17 5m-40 5 12-4m13 2 16 4m-40 12 16-7 20 7"/>
+        <path stroke="var(--color-background)" stroke-width=".9" d="M-4-60l5-4m-8 17 7-4m-11 15 7-4m4 4 9 3m-18 7 8-4m5 5 7 3"/>
+      </g>
+      <g id="grove">
+        <use href="#fir" transform="scale(.52 .69)"/>
+        <use href="#fir" transform="translate(14 1) scale(.35 .53)"/>
+        <use href="#fir" transform="translate(30 2) scale(.62 .84)"/>
+        <use href="#fir" transform="translate(49 1) scale(.39 .62)"/>
+        <use href="#fir" transform="translate(58) scale(.32 .48)"/>
+      </g>
+      <g id="grass">
+        <path d="M-14 1h7m10 0h11M-4 0q-2-3-6-4M0 0q0-8 3-12M4 0q2-4 7-5"/>
+        <path fill="currentColor" stroke="none" d="M-1 0Q-5-8-9-9q6 0 8 9M1 0q1-8 8-10Q5-7 1 0"/>
+      </g>
+      <g id="sprig">
+        <path d="M0 0C-4-9 3-14 1-22" fill="none" stroke-width="1.2"/>
+        <path fill="currentColor" stroke="none" d="M1-20Q-4-24-2-30Q3-26 1-20
+          M1-16Q2-23 10-24Q7-18 1-16
+          M0-12Q-7-14-9-21Q-2-20 0-12
+          M-1-7Q3-15 12-14Q7-8-1-7
+          M-1-3Q-10-5-13-12Q-5-11-1-3"/>
+      </g>
+      <g id="meadow" stroke-width="1.15">
+        <use href="#grass"/>
+        <use href="#grass" transform="translate(27 -4) scale(.5)"/>
+        <use href="#grass" transform="translate(76 3) scale(.74)"/>
+        <path d="M10-2h8m15 0h19m-31 5h18m17-9h6M44 5h15m-13-9-3-3m6 3 1-5m2 4 3-2"/>
+      </g>
+    </defs>
+
+    <!-- Sky and distant hills -->
+    <g>
+      <g class="night-sky">
+        <path fill="currentColor" d="M412 18a15 15 0 1 0 16 22 17 17 0 0 1-16-22Z"/>
+        <use href="#star" x="211" y="28"/>
+        <use href="#star" x="367" y="46"/>
+        <use href="#star" x="472" y="34"/>
+        <use href="#star" x="158" y="53"/>
+        <path stroke-width="2" d="M123 32h0m71 27h0m53-43h0m17 29h0m48-22h0m44-9h0m28 14h0m61-15h0m5 47h0m57-42h0m5 30h0"/>
+      </g>
+      <g class="day-only">
+        <circle cx="414" cy="33" r="13"/>
+        <path d="M414 13V9m0 48v-4m20-20h5m-49 0h4m6-14-3-3m31 31 3 3m-31-3-3 3m31-31 3-3M193 39q5-1 9 5 2-6 10-7m3-9q4 0 6 3 2-4 7-5m15 17q3-1 5 2 2-4 6-4"/>
+      </g>
+      <g opacity=".6">
+        <path d="M39 92q58-30 99-20t78 14q35-2 63 8M325 88c51-18 56-5 104-13s72-26 103-19 77 30 108 22"/>
+        <path d="M104 89q43-18 100 4m167-4q54 7 120-25m-74 25q16-1 34-8m-281 12 39 3"/>
+        <path d="M154 68h39m-19-4h42m-6-4h19m222-10h45m-17-4h20m-99 14h30"/>
+      </g>
+      <g opacity=".35">
+        <use href="#grove" transform="translate(159 104) scale(.62 .34)"/>
+        <use href="#grove" transform="translate(196 105) scale(.55 .24)"/>
+        <use href="#grove" transform="translate(357 108) scale(.56 .33)"/>
+        <use href="#grove" transform="translate(396 104) scale(.58 .26)"/>
+        <use href="#grove" transform="translate(425 105) scale(.75 .41)"/>
+        <use href="#grove" transform="translate(462 104) scale(.77 .55)"/>
+      </g>
+      <path fill="var(--color-background)" stroke="none" d="M0 95q71-19 188 6t206 5 266-20v43H0Z"/>
+      <path d="M0 95q71-19 188 6t206 5 266-20"/>
+      <path d="M32 102q76-13 162 6m165 9q56-15 104-14m-28 5q39-8 85-5M103 105q46 0 80 8"/>
+      <use href="#grove" transform="translate(186 121) scale(.98 .82)"/>
+      <use href="#fir" transform="translate(252 116) scale(.49 .57)"/>
+      <use href="#grove" transform="translate(358 119) scale(.64 .54)"/>
+
+      <!-- The house -->
+      <g stroke-width="1.45" fill="var(--color-background)">
+        <path d="M266 116V91l21-26 22 26v25Z"/>
+        <path d="M309 91h42v25h-42z"/>
+        <path fill="url(#hatching)" d="M309 91h42v25h-42z"/>
+        <path d="M263 93l24-31h47l22 31h-48l-21-26-20 26Z"/>
+        <path fill="currentColor" d="M288 63h46l20 28h-45z"/>
+        <path stroke="var(--color-background)" stroke-width=".9" d="M295 67h15m3 0h17m-32 4h6m6 0h21m-29 5h19m4 0h11m-29 5h8m4 0h20m-30 5h15m4 0h15"/>
+        <path d="M316 72V54h8v18m-10-18v-3h12v3Z"/>
+        <g class="chimney-smoke" fill="none" stroke-width="1.2" opacity=".65">
+          <path pathLength="100" d="M320 48c-2-9 20-7 14-16s10-10 9-19"/>
+          <path pathLength="100" d="M323 48c4-8 20-7 15-17s7-8 12-14" opacity=".65"/>
+          <path pathLength="100" d="M319 48c1-10 15-8 11-18s12-12 10-21" opacity="0"/>
+        </g>
+        <path fill="currentColor" d="M281 116V97q6-5 12 0v19z"/>
+        <path d="M278 118h18m-19 2h20M284 82h6v7h-6z"/>
+        <g fill="currentColor" stroke="var(--color-background)" stroke-width="1">
+          <path d="M269 98h9v11h-9zM296 98h9v11h-9zM315 98h11v11h-11zM335 98h11v11h-11z"/>
+          <path d="M273.5 98v11m27-11v11m20-11v11m20-11v11M269 103h9m18 0h9m10 0h11m9 0h11M290 105h1"/>
+        </g>
+        <path d="M248 116h31m16 0h76m-70 3h39m-87 1h18"/>
+      </g>
+
+      <!-- Pasture and winding path -->
+      <path fill="var(--color-background)" stroke="none" d="M0 107q74-5 152 4t120 12l81-3q87-13 125-11t182-14v84H0Z"/>
+      <path d="M0 107q74-5 152 4t120 12m81-3q87-13 125-11t182-14"/>
+      <path d="M282 121c-59 13 114 11 63 25-38 10-85 24-66 52Q284 205 293 210M292 121c-38 9 121 8 85 27-19 10-61 23-9 57L376 210" stroke-width="1.35"/>
+      <path d="M290 130q14 3 36 4m48 6q7 4-11 10m-27 1-24 7m-9 6q-14 6-19 15m53-10q-5 11 8 21m-63-4 2 6m21-20 6-3m-13 16-3 6m19-1-2 5m45-50 6-2m-21 17 7-3m-14 22 1 4"/>
+      <use href="#meadow" transform="translate(219 137) scale(.67)"/>
+      <use href="#meadow" transform="translate(153 127) scale(.49)"/>
+      <use href="#meadow" transform="translate(391 146) scale(.47)"/>
+      <use href="#meadow" transform="translate(487 133) scale(.68)"/>
+      <path d="M238 128h18m-35 11h46m-13 5h39m-21-7h18m-10 12h27m65-25h21m-7 4h31m-24 5h12m67 4h42m-69-21h-14"/>
+      <!-- Grazing cow -->
+      <g class="day-only" transform="translate(432 109)" stroke-width="1.4">
+        <path fill="currentColor" d="M0 16 6 5Q8 1 14 2L33 1Q42 0 41 8L39 16l1 10h-2l-3-11-2 10h-2l1-12q-8 5-16 2l-1 11h-2l-1-12-3 11H7l2-13-6 8-5 3-4-2 3-5-3-3 5 1 3-3z"/>
+        <path d="M39 3q5 2 4 9l2 5m-49-2-3-1m-1 12h11m3 2h15m5-1h19"/>
+        <path fill="var(--color-background)" stroke="none" d="M11 3q4 4 0 9l4 1q3-7 8-6l-1-4zm12 12q2-6 7-5t3-8q6 0 6 5-5 0-5 5z"/>
+      </g>
+      <g opacity=".68">
+        <use href="#grove" transform="translate(84 136) scale(1.28 1.18)"/>
+        <use href="#grove" transform="translate(505 133) scale(1.23 1.12)"/>
+      </g>
+      <use href="#fir" transform="translate(77 147) scale(1.15 1.12)"/>
+      <use href="#fir" transform="translate(140 149) scale(1.37 1.51)"/>
+      <use href="#fir" transform="translate(174 147) scale(.8 .87)"/>
+      <use href="#fir" transform="translate(504 146) scale(1.08 1.1)"/>
+      <use href="#fir" transform="translate(554 142) scale(1.48 1.46)"/>
+      <use href="#fir" transform="translate(600 133) scale(1.03 .98)"/>
+    </g>
+
+    <!-- Each half of the gate swings around its own hinge. -->
+    <g class="homestead-fence" stroke-width="1.5" fill="var(--color-background)">
+      <g id="fence">
+        <path d="M-60 118 234 152v6L-60 122ZM-60 134 234 177v6L-60 138Z"/>
+        <path d="M74 161v-35l4-2 2 2v36zm69 13v-40l4-3 3 3v42zm85 19v-49l5-5 5 5v51Z"/>
+        <path d="M77 131v26m70-19v31m85-21v38M98 139l27 3m36 12 26 3m-78 3 25 4m58 10 28 4m-51-30 51 6"/>
+        <g fill="none">
+          <use href="#meadow" transform="translate(66 163) scale(.85)"/>
+          <use href="#meadow" transform="translate(140 178) scale(.9)"/>
+          <use href="#meadow" transform="translate(217 193) scale(.65)"/>
+          <use href="#grass" transform="translate(233 196) scale(1.3)"/>
+          <path d="M68 168h21m7-2 38 5m20 10 48 6m-41-1 23 4m18 7 20 2m8 3h17m-2-5h10"/>
+          <use href="#sprig" transform="translate(96 163) rotate(-24) scale(.6)"/>
+          <use href="#sprig" transform="translate(185 185) rotate(12) scale(.8)"/>
+        </g>
+      </g>
+      <use href="#fence" transform="translate(660 -2) scale(-1 1.01)"/>
+      <g class="gate-leaf">
+        <g id="gate-rails">
+          <path d="M240 169h87v5h-87zM242 185l77-33 4 5-77 33z"/>
+          <path d="M239 151h90v6h-90zM239 185h90v6h-90z"/>
+          <path d="M239 149h7v44h-7zM322 149h7v44h-7zM279 157h6v28h-6z"/>
+          <path d="M253 154h17m17 0h29m-62 34h42m-61-33h8m-8 34h8" stroke-width="1"/>
+        </g>
+      </g>
+      <g transform="translate(660 0) scale(-1 1)">
+        <g class="gate-leaf"><use href="#gate-rails"/></g>
+      </g>
+    </g>
+  </svg>
+</div>

@@ -3,16 +3,27 @@ layout: default
 ---
 
 <section class="landing-section">
-  <h1>Hi, I'm Mitchell.</h1>
-  <p>Amateur writer and thinker.</p>
-  <p>What I'm up to right <a href="{{ site.baseurl }}/now/">now</a>.</p>
-</section>
+  <p>Hi, I'm Mitchell. Welcome here.</p>
+  <h1>We're building private digital land<br>to serve the public good.</h1>
 
-<section class="landing-section landing-paths">
-  <h2>On this site</h2>
-  <ul>
-    <li><a href="{{ site.baseurl }}/writing/">Writing</a> for essays, reflections, and notes.</li>
-    <li><a href="{{ site.baseurl }}/projects/">Projects</a> for the things I am building.</li>
-    <li><a href="{{ site.baseurl }}/reading/">Reading</a> for books I am reading and have read.</li>
-  </ul>
+  {% include homestead.html %}
+  <nav class="landing-paths" aria-label="On this site">
+    {% include cottage-path.html %}
+    <a href="{{ site.baseurl }}/now/">
+      <svg viewBox="0 0 56 52" aria-hidden="true"><use href="#mailbox"/></svg>
+      <span>What I'm up&nbsp;to right <u>now</u>.</span>
+    </a>
+    <a href="{{ site.baseurl }}/writing/">
+      <svg viewBox="0 0 56 52" aria-hidden="true"><use href="#inkwell"/></svg>
+      <span>Writing</span>
+    </a>
+    <a href="{{ site.baseurl }}/projects/">
+      <svg viewBox="0 0 56 52" aria-hidden="true"><use href="#toolbox"/></svg>
+      <span>Projects</span>
+    </a>
+    <a href="{{ site.baseurl }}/reading/">
+      <svg viewBox="0 0 56 52" aria-hidden="true"><use href="#books"/></svg>
+      <span>Reading</span>
+    </a>
+  </nav>
 </section>

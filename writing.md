@@ -4,6 +4,10 @@ title: Writing
 permalink: /writing/
 ---
 
+Collection of all my long-form writing. The shorter stuff is on [X](https://www.x.com/{{site.footer-links.x}}).
+
+---
+
 <div class="posts">
   {% for post in site.posts %}
     <article class="post">
