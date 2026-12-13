@@ -2,6 +2,16 @@
   <svg viewBox="0 0 660 210" width="660" height="210" aria-hidden="true"
        stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none">
     <defs>
+      <!-- Flat stones and loose gravel, shared with the path below the gate. -->
+      <g id="flagstone" stroke-width="1.4">
+        <path fill="currentColor" fill-opacity=".1" d="M-16-2l6-4 19 1 7 4-3 4-20 2-9-3Z"/>
+        <path d="M-15 4l8 3 19-2" stroke-width=".9"/>
+      </g>
+      <g id="fieldstone" stroke-width="1.4">
+        <path fill="currentColor" fill-opacity=".1" d="M-15 1l3-5 14-2 12 3 2 5-8 3-18-1Z"/>
+        <path d="M-10 6l18 1 6-2" stroke-width=".9"/>
+      </g>
+      <path id="gravel" d="M-7 0h1m4-3h0m1 6h2m5-4h0" stroke-width="1.8"/>
       <pattern id="hatching" width="4" height="4" patternUnits="userSpaceOnUse">
         <path d="M-1 1 1-1M0 4 4 0M3 5 5 3" stroke-width=".8"/>
       </pattern>
@@ -99,8 +109,17 @@
       <!-- Pasture and winding path -->
       <path fill="var(--color-background)" stroke="none" d="M0 107q74-5 152 4t120 12l81-3q87-13 125-11t182-14v84H0Z"/>
       <path d="M0 107q74-5 152 4t120 12m81-3q87-13 125-11t182-14"/>
-      <path d="M282 121c-59 13 114 11 63 25-38 10-85 24-66 52Q284 205 293 210M292 121c-38 9 121 8 85 27-19 10-61 23-9 57L376 210" stroke-width="1.35"/>
-      <path d="M290 130q14 3 36 4m48 6q7 4-11 10m-27 1-24 7m-9 6q-14 6-19 15m53-10q-5 11 8 21m-63-4 2 6m21-20 6-3m-13 16-3 6m19-1-2 5m45-50 6-2m-21 17 7-3m-14 22 1 4"/>
+      <path d="M282 121q-28 6 2 9m8 2 27 3m35 11-15 4m-12 3q-21 5-33 13m-9 6-7 8m1 17q4 7 14 13M292 121q-15 4 6 6m12 2 24 2m12 1q44 4 31 12m-8 6-15 7m-9 7q-13 8-5 19m14 13 22 14" opacity=".8"/>
+      <g opacity=".87">
+        <path d="M280 125h5m5 4h6m6 1h4m8 2h7m8 2h8m6 2h9m4 2h9m-1 4h10m-19 3h7m-22 5h12m-31 6h13"/>
+        <use href="#fieldstone" transform="translate(313 163) scale(.48 .35)"/>
+        <use href="#flagstone" transform="translate(302 172) scale(.6 .45)"/>
+        <use href="#fieldstone" transform="translate(309 184) scale(-.7 .58)"/>
+        <use href="#flagstone" transform="translate(322 199) scale(.81 .68)"/>
+        <use href="#gravel" transform="translate(331 173) scale(.72)"/>
+        <use href="#gravel" transform="translate(290 191)"/>
+        <use href="#gravel" transform="translate(351 201)"/>
+      </g>
       <use href="#meadow" transform="translate(219 137) scale(.67)"/>
       <use href="#meadow" transform="translate(153 127) scale(.49)"/>
       <use href="#meadow" transform="translate(391 146) scale(.47)"/>
