@@ -13,5 +13,22 @@ layout: default
     Written on {{ page.date | date: "%B %e, %Y" }}
   </div>
 
+  {% if page.previous or page.next %}
+    <nav class="post-nav" aria-label="More writing">
+      {% if page.previous %}
+        <a rel="prev" href="{{ page.previous.url | relative_url }}">
+          <small>&larr; Older post</small>
+          <span>{{ page.previous.title | escape }}</span>
+        </a>
+      {% endif %}
+      {% if page.next %}
+        <a rel="next" href="{{ page.next.url | relative_url }}">
+          <small>Newer post &rarr;</small>
+          <span>{{ page.next.title | escape }}</span>
+        </a>
+      {% endif %}
+    </nav>
+  {% endif %}
+
   {% include disqus.html %}
 </article>
