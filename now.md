@@ -4,12 +4,10 @@ title: Now
 permalink: /now/
 ---
 
-What I'm up to right now.
+Currently living in Ontario, Canada.
 
-## Learning
+I work full-time as an engineer making automation software for semiconductor manufacturing.
 
-I am reading up on networking protocols and the technology foundational to WireGuard and Tailscale.
+In my limited free time, I build things that will help people navigate a world filled with rogue AI and constant, personalized advertising. For the short list and links, see [Projects]({{ site.baseurl }}/projects/).
 
-## Projects
-
-I'm actively building a few things right now. For the short list and links, see [Projects]({{ site.baseurl }}/projects/).
+Check out what I'm [currently reading]({{ site.baseurl }}/reading/).
