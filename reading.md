@@ -12,7 +12,7 @@ The only review I've ever done publicly is <a href="{{ site.baseurl }}/thirty/">
 
 The Servile State - Hilaire Belloc
 
-The Limits of Correctness - Brian Cantwell Smith
+Breakneck - Dan Wang
 
 ## Bookshelf
 
