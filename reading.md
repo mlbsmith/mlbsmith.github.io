@@ -12,7 +12,7 @@ The only review I've ever done publicly is <a href="{{ site.baseurl }}/thirty/">
 
 The Servile State - Hilaire Belloc
 
-Breakneck - Dan Wang
+Howling Dark - Christopher Ruocchio
 
 ## Bookshelf
 
